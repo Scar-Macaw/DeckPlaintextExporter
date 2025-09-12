@@ -8,7 +8,7 @@ import retrofit2.converter.gson.GsonConverterFactory;
 
 import java.io.*;
 
-public class DeckGet {
+public class DeckList {
     private deckData info;
     private String baseURL;
     private String deckLink;
@@ -16,7 +16,7 @@ public class DeckGet {
 
 
 
-    public DeckGet(String link, String format){
+    public DeckList(String link, String format){
         baseURL = "https://api2.moxfield.com/v2/decks/all/";
         deckLink = cutLink(link);
         deckFormat = format;

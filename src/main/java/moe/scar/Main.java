@@ -9,12 +9,12 @@ public class Main {
         Scanner sc = new Scanner(System.in);
         System.out.println("deck link:");
         String deckLink = sc.nextLine();
-        DeckGet myDeck = new DeckGet(deckLink, "mtgo");
+        DeckList myDeck = new DeckList(deckLink, "mtgo");
         myDeck.getList();
     }
 
-    public static DeckGet getDeck(String deckLink) {
-        DeckGet deck = new DeckGet(deckLink, "mtgo");
+    public static DeckList getDeck(String deckLink) {
+        DeckList deck = new DeckList(deckLink, "mtgo");
         deck.getList();
         return deck;
     }
